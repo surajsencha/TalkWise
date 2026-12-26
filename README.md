@@ -4,7 +4,7 @@ TalkWise is an Android assistant that suggests context-aware replies using a use
 
 ## Planned stack
 
-- Android: Kotlin, Jetpack Compose
+- Android: Flutter with Kotlin for notification access
 - Backend: Python, Flask
 - Database: PostgreSQL with pgvector
 - AI: replaceable LLM and embedding providers
@@ -19,4 +19,4 @@ TalkWise is an Android assistant that suggests context-aware replies using a use
 
 ## Project status
 
-Architecture and low-level design are documented. Implementation has not started.
+Project architecture and implementation planning are complete. Backend development is currently in progress.
